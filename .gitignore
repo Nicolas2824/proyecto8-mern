@@ -1,0 +1,18 @@
+# Dependencias
+node_modules/
+client/node_modules/
+
+# Entornos
+.env
+
+# Build
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
